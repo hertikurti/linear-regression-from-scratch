@@ -31,7 +31,7 @@ def plot_learning_rates(X, y, best_mse, path):
     fig, ax = plt.subplots(figsize=(8, 4.5))
     for lr in [0.01, 0.1, 0.5]:
         model = LinearRegressionGD(learning_rate=lr, n_iters=500).fit(X, y)
-            diverged = model.diverged_ or model.loss_history_[-1] > model.loss_history_[0]
+        diverged = model.diverged_ or model.loss_history_[-1] > model.loss_history_[0]
         label = f"α = {lr}" + ("  (divergjon)" if diverged else "")
         ax.plot(model.loss_history_, label=label)
     ax.axhline(best_mse, color="black", linestyle="--", linewidth=1, label="Minimumi (ekuacionet normale)")
