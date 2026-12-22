@@ -1,6 +1,3 @@
-# linear-regression-from-scratch
-Regresion linear nga zeroja me NumPy: ekuacionet normale dhe gradient descent, të krahasuara me scikit-learn.
-
 # Regresion linear nga zeroja
 
 Regresion linear i implementuar vetëm me NumPy, me dy metoda: **ekuacionet normale** (Algjebër Lineare) dhe **gradient descent** (Kalkulus). Rezultatet krahasohen me scikit-learn mbi dataset-in California Housing.
